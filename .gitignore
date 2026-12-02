@@ -14,5 +14,5 @@ models/
 reality_view.egg-info/
 *.egg-info/
 scratch_dbg/
-.env
-.env.*
+config.bat
+node_modules

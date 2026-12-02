@@ -3,6 +3,9 @@
 
   python docs/make_diagrams.py        -> docs/reference/pipeline_overview.png, docs/reference/pipeline_detail.png
 """
+import utils.http_session
+import utils.transport
+import utils.session
 import matplotlib
 
 matplotlib.use("Agg")
